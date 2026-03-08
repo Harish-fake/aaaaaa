@@ -32,6 +32,35 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+.env.development
+.env.production
+.env.test
+
+# Sensitive information
+*.log
+*.lock
+.DS_Store
+secrets.json
+credentials.json
+
+# API keys and tokens
+*secret*
+*token*
+*apikey*
+.npmrc
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +68,28 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Build outputs
+build/
+dist/
+*.apk
+*.ipa
+*.aab
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+__pycache__/
+*.pyc
+*.pyo
+*.env
+venv/
+.venv/
+env/
+.eggs/
+*.egg-info/
+Thumbs.db
+desktop.ini
